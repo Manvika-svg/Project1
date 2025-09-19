@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+</head>
+<body>
+    <header>
+         <details>
+        <summary>
+            &#x2630; Menu
+                
+        
+         <table>
+                <th width="1200"><a href="webintro.html" target="_blank">Intro</a></th>
+                <th width="1400"><a href="basictags.html" target="_blank">HTML1</a></th>
+                <th width="1400"><a href="table.html" target="_blank">HTML2</a></th>
+                <th width="1200"><a href="boiler.html" target="_blank">HTML3</a></th>
+                <th width="1500"><a href="form.html" target="_blank">HTML4</a></th>
+                <th width="120"><a href="website.html" target="_blank">HTML5</a></th>
+            
+            
+            
+            </table>  
+            
+</details></header>
+<main>    
+    <h1>File Path System:</h1>
+    <img src="https://i.ytimg.com/vi/hxto_sRZsBg/maxresdefault.jpg" height="300px" alt="image">
+    <p>The most fundamental thing about the website is:<strong>A website is not a one single file.</strong>It is collection of different files(HTML,CSS,JavaScript,images,fonts,videos) that all need to work together.Thes files are organized into folders,just like documents on the computer.</p>
+    <p>The browser needs an exact, unambiguous address to locate the file.<strong><em>A file path is that address.</em></strong></p>
+    <h2>Two Types of File Path:</h2>
+    <h3>A.Relative File Paths (The most important for the projects):</h3>
+    <img src="https://i.sstatic.net/JRKaY.png" height="250px" alt="image">
+    <p>A relative file path gives directons to a file <b>starting from the location of the file you are currently in.</b> Most of the time it is used, for linking your own files together(images,CSS,other HTML pages).</p>
+    <h4>Key Points:</h4>
+    <ul> 
+        <img src="https://myschoolhouse.in/admin-panel/assets/uploads_img/65b0b5137b914_D_24_01_2024_T_06_58_27am.jpg" height="300px" alt="image"> 
+        <li>Used for linking files within the same project.</li>
+        <li>Shorter and more flexible when moving projects.</li>
+    </ul>
+    
+
+
+    <h3>B.Absolute File Paths:</h3>
+    <img src="https://www.wikihow.com/images/thumb/3/3c/Find-a-File%27s-Path-on-Windows-Step-14.jpg/v4-1200px-Find-a-File%27s-Path-on-Windows-Step-14.jpg" height="300px" alt="image">
+    <p>An absolute file paths gives the <strong>full, complete URL</strong>to a resource on the web. It starts with <em>http:// or https:// .</em></p>
+    <h4>When to use:</h4>
+    <p>Use absolute paths when you are linking to a resource that is <b>Not on your own website.</b></p>
+    <ul>
+        <li>Linking to another website.</li>
+        <li>Using a font from Google Fonts.</li>
+        <li>Using an image from an image-hosting service.</li>
+    </ul>
+    <h4>Key Points:</h4>
+    <ul> 
+        <img src="https://raw.githubusercontent.com/Codecademy/docs/main/media/abs-filepath.png" height="300px" alt="image">
+        <li>Works anywhere, since it includes full URL or directory.</li>
+        <li>Breaks easily if the domain or folder structure changes.</li>
+    </ul>
+    <h3>Things to Remember: </h3>
+    <ol> 
+        <li><strong>For your own Files(Internal Links): <em>Always use Relative Paths.</em></strong><ul>
+            <li>filename.html(Same folder)</li>
+            <li>folder/filename.html(Go down)</li>
+            <li>../filename.html(Go Up)</li>
+        </ul></li>
+        <li><strong>For other Websites' Files(External Links): <em>Always use absolute Paths.</em></strong><ul>
+            <li>https//www.example.com/page.html</li>
+        </ul></li>
+    </ol>
+
+
+
+
+   <h1>HTML Boiler Code</h1>
+   <img src="https://nextbridge.com/wp-content/uploads/2022/04/Know-Everything-About-boilerplate-code-In-programming.jpg" height="200px" alt="image">
+   <p>A web browser is program that needs <b>specific,predictable instructions </b>to do its job. It just can't given a file with a &lt;h1&gt; tag and expect it to know what kind of document it is, what language it's in, or how to render it properly.It needs to be given the proper browser essential "setup information" which requires the addition of <b><em>bolier plate.</em></b></p>
+<p>The <b>HTML boilerplate</b> is the <em>basic structure</em> of any HTML document.It includes the essential tags needed for the browsers to properly render the page.</p>
+<h2>Basic HTML Boilerplate Code:</h2>
+<img src="https://codingjasimweb.com/wp-content/uploads/2024/10/HTML-BOILERPLATE2.png" height="500px" alt="img">
+<h3>Overview of Code:</h3>
+<h4><em>1.&lt;!DOCTYPE html&gt;</em></h4>
+<ul>
+    <img src="./Screenshot (3).png" height="100px" alt="image">
+    <li>It is called the <b>Document Type declaration.</b></li>
+    <li>It declares HTML5 document type.</li>
+    <li>This must always be the<b> first line</b> in the file.</li>
+</ul>
+
+<h4>2.&lt;html lang="en"&gt;...&lt;/html&gt;</h4> 
+<ul>
+    <img src="./Screenshot (6).png" height="100px" alt="image">
+    <li>This is the <b>root element</b> that wraps your entire page.</li>
+    <li>The <em>lang="en"</em> declares that the primary language of the page content is <em>English</em>.This is very important for accessibility and SEO.The lang="" can be changed.</li>
+</ul>
+<h4>3.&lt;head&gt;...&lt;/head&gt;</h4>
+<ul>  
+    <img src="./Screenshot (5).png" height="300px" alt="image">
+    <li>It contains <em>metadata(not shown on page).</em></li>
+    <li>It works <em>behind the scenes</em>information that is for the browser, not for the user to see on the page.</li>
+</ul>
+<h4>4.&lt;meta charset="UTF-8"&gt;</h4>
+<ul>
+    <li>Computer understands numbers so for displaying text, they use a <em>"character set"</em> to map numbers to letters.</li>
+    <li>This meta tag tells the browser to use <em><b>UTF-8,</b></em>,which is the universal standard character set for the web.</li>
+    <li>This line is essential to prevent <em><b>text encoding </b></em>issues.</li>
+</ul>
+<h4>5.&lt;meta name="viewport"...&gt;</h4>
+<ul>
+    <li>This ensures <b><em>resposive design</em></b> on the mobile.</li>
+    <li>This line tells the browser to render the page in a way that is optimized for mobile screens.</li>
+</ul>
+<h4>6.&lt;title&gt;...&lt;/title&gt;</h4>
+<ul>
+    <li>This shows the title of the browser.</li>
+    <li>This tag sets the text that appears in the browser tab, in bookmark lists, and in search engine results.</li>
+    <li>It is critical piece of metadata for both usability and SEO. </li>
+</ul>
+<h4>7.&lt;body&gt;...&lt;/body&gt;</h4>
+<ul>
+    <img src="./Screenshot (4).png" height="300px" alt="image">
+    <li>This is the main content of the webpage.</li>
+    <li>All the tags will go inside the <em><b>&lt;body&gt; tag.</b></em></li>
+    <li>This is the container for everything the user will actually see on the page.</li>
+</ul>
+<h3>Importance of Boilerplate:</h3>
+<ul> 
+    <img src="https://www.paulirish.com/wp-content/uploads/2010/08/html5boilerplate_ss.png" height="350px" alt="image"></ul>
+
+  <p><strong>For reference watch the video:</strong></p>
+    <iframe src="https://www.youtube.com/embed/k78lNSAB8VY?autoplay=1&mute=1" allowfullscreen></iframe>
+</main>
+ 
+   <footer> 
+                <p><strong>Copyright &copy; 2025 My Website Project. All the rights are reserved.</strong></p>
+                 </footer>            
+ 
+</body>
+</html>

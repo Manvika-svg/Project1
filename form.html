@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+</head>
+<body>
+    <header>
+         <details>
+        <summary>
+            &#x2630; Menu
+                
+        
+         <table>
+                <th width="1200"><a href="webintro.html" target="_blank">Intro</a></th>
+                <th width="1400"><a href="basictags.html" target="_blank">HTML1</a></th>
+                <th width="1400"><a href="table.html" target="_blank">HTML2</a></th>
+                <th width="1200"><a href="boiler.html" target="_blank">HTML3</a></th>
+                <th width="1500"><a href="form.html" target="_blank">HTML4</a></th>
+                <th width="120"><a href="website.html" target="_blank">HTML5</a></th>
+            
+            
+            
+            </table>  
+            
+</details>
+    </header> 
+    <main>
+        <h1>HTML || FORMS</h1> 
+        <img src="https://cdn.educba.com/academy/wp-content/uploads/2019/08/HTML-Form-Controls.jpg" height="200px" alt="image">
+        <p><strong>HTML <em>&lt;form&gt; </em> </strong> are used in the websites in order to <em>collect data or information from the user</em> and send it to the server. Without this log in, search bar, post a comment,etc. not possible. <br><br>They are essential for collecting user input on web pages.They incorporate a varitey of interactive controls such as text fields,numeric inputs,email fields, password fields,checkboxes, radio buttons, and submit buttons.</p> 
+
+        <img src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_435,h_283/https://eduitlearning.in/wp-content/uploads/2025/06/forms.png" height="300px" alt="image">
+
+        <h2>The &lt;input&gt; Elements: The Box For User Data</h2>
+        <p>This is the most common form tag. It's a <em>self closing tag</em> that creates an input field.Its behaviour changes based on its type attribute.</p>
+        <p>The most basic type is <em>text.</em></p>
+        <p><strong><em>&lt;input type = "text"&gt;</em></strong></p>
+        
+        <h2>The &lt;label&gt;</h2>
+        <p>The <em>&lt;label&gt;</em> is used for giving <em>labels </em> in the &lt;form&gt; elements.It's a tag specifically designed to be the title for a form field.</p>
+    <P>This is basically used to specify what is to be filled in the box formed by using &lt;input&gt; tag.It means it provide title to the box.</P>
+      <p><strong><em>Note: </em></strong> But the &lt;label&gt; and the &lt;input&gt; are completely separated, means not related things.The browser doesn't know they belong together. </p>
+      <h3>Connecting &lt;label&gt; and &lt;input&gt; tag together : <em>id </em> and <em>for</em></h3>
+      <p>We need a unique naming system.</p>
+      <p>The unique name can be given using <b><em>id</em></b> and <b><em>for</em></b> in this way:</p>
+        <ul> 
+            <li>First, give the input box unique name that no other element on the page has. The attribute for a unique name is <strong><em>id.</em></strong>Give a name using id attribute.</li>
+            <li>Now, tell the label which element it is <strong><em>for.</em></strong> The <em>for</em> attribute on the label must match the <em>id</em> of the input.</li>
+        </ul>
+        <p><strong>Now a powerful explicit connection has been created between <em>&lt;label&gt;</em> and <em>&lt;input&gt;</em> </strong></p>
+        <p><strong>If clicks on the text <em>(&lt;label&gt;)</em> then the cursor will automatically jump into the text box <em>(&lt;input&gt;)</em>.</strong></p>
+        
+      
+
+        <h2>Need For Submission:The &lt;form&gt; and submit</h2>
+        <p>After filling the required data of users, the data must be submitted so that it can be stored somewhere in the database. This requires <em>submit button</em> in the &lt;form&gt; </p>
+        <p>This can be done in the following ways:</p>
+        <ol>
+            <li> Wrap all the form fields in a <em>&lt;form&gt; tag.This tag acts as the main container which is part of one single submission.</em></li>
+            <li>Add a button that asks the foem to submit.It can be created by putting <em>submit type</em> in &lt;image&gt; tag i.e. <strong><em>&lt;input type = "submit"&gt;.</em></strong></li>
+        </ol>
+            <p><strong> It will create a submit button in the form. </strong></p>
+            
+            <p>It will have a complete visual form with the fields and a <em>submit button.</em> When button is clicked,the page reloads, but the data doesn't go anywhere yet.</p>
+
+            <h2>Data Identification: <em>name</em> Attribute</h2>
+            <p>When the form is submitted, the browser needs to package the data to send to a server.After taking input from the user in which part, the server will stored the data and how it will differeniate the different type of input like firstname and lastname. </p>
+            <p>The <strong><em>name</em></strong> attribute is used for this whose main purpose is to be the<strong>data label</strong> or the <strong>key </strong>for the submitted value.</p>
+            <p><strong>Now it will have a truly functional form, ready to send meaningful data. When submitted, the browser will create a package that looks like this:</strong></p>
+            <ul>
+                <li>firstName = (whatever the user typed)</li>
+                <li>lastName = (whatever the user typed)</li>
+            </ul>
+
+
+            <h2>Selecting One: <em>Radio </em>Button</h2>
+            <p>For selecting one option, needs an input type. This type is <em>radio button.</em> i.e. <em>&lt;input type = "radio"&gt;.</em></p>
+            <p><strong>Now, how does the browser know which radio buttons belong to the same question?</strong></p>
+            <p><strong>The Rule: </strong>All radio buttons in a single group <em>must share the same name attribute.</em> The name acts as the group identifier.</p>
+            <h3>Attributes used in <em>radio</em> type input:</h3>
+            <ul>
+                <li><strong><em>type="radio": </em></strong>Creates the circular radio button.</li>
+                <li><strong><em>name="option": </em></strong>This is the <em>critical </em>part. Because all three have the same name, the browser knows they are a single group and will only let be select one.</li>
+                <li><strong><em>id="optionA": </em></strong>Each input still needs a unique so its specific label can connect to it.</li>
+                <li><strong><em>value="A": </em></strong>This is the actualn data that will be sent to the server if this option is selected.If the user clicks "A",the form will send <em>option=A. </em>Without the value, the data would be meaningless.</li>
+            </ul>
+
+
+            <h2>Selecting Many: <em>Checkboxes</em></h2>
+            <p>For selecting multiple options, a <em>radio button </em>won't work, because it can only select one. This needs an input type that allows for multiple selections.This is the <strong>checkbox: </strong><em>&lt;input type = "checkbox"&gt;.</em> </p>
+            <h3>Attributes used in <em>checkbox</em> type input:</h3>
+            <ul>
+               <li><strong><em>type="checkbox": </em></strong>Creates the square checkbox.</li>
+                <li><strong><em>name="option": </em></strong>All the three share <em>this same name.</em></li>
+                <li><strong><em>id="optionA": </em></strong>Each has a <em>unique id</em> for its label.</li>
+                <li><strong><em>value="A": </em></strong>each has a <em>unique value</em>  to identify which option is chosen.</li> 
+           
+            </ul>
+            <p><strong>Number of required chechboxes have been formed and can be clicked and selected as many as you want.</strong></p>
+
+
+
+            <h2>A Better Button: <em>&lt;button&gt;</em> Element</h2>
+            <p>The <em>&lt;input type= "submit"&gt;</em> works, but it's very limited.Use the <em>&lt;button&gt; </em>element.It's a  container tag, meaning it has an opening and closing tag. athos allows to put other HTML elements <em>inside</em> it.</p>
+           <h3>Attributes used in <em>&lt;button&gt;</em>:</h3>
+           <ul>
+               <li><strong><em>&lt;button&gt;: </em></strong>The container for the button.</li>
+                <li><strong><em>type="submit": </em></strong>This is very important. This attribute tells the button to act as a form submit button. </li>
+                <li><strong><em>&lt;strong&gt;Submit&lt;/strong&gt;: </em></strong>The other HTML tags, like &lt;strong&gt; or even an &lt;img&gt;, right iside our button!</li>
+                 </ul>
+            <p><strong>A more flexible and powerful button that has the exact same submit functionality can be created.</strong></p>
+
+
+                  <h2>A Long-Form Text: <em>&lt;textarea&gt;</em></h2>
+                 <p>The <em>&lt;input type= "text"&gt;</em> is great for single lines of text like a name, but not good for longer input.The element  used for multi-line text input is <em><strong>&lt;textarea&gt;</strong></em> tag.It has an opening and closing tag and also linked to a &lt;label&gt; using the same for and id pattern. </p>
+                 <h3>Attributes used in <em>&lt;textarea&gt;:</em></h3>
+                  <li><strong><em>rows="4": </em></strong>This attribute controls the visible height of the text area, suggesting it should be about 4 lines of text tall.</li>
+                <li><strong><em>cols="50": </em></strong>This controls the visible width, suggesting it should be about 50 characters wide. </li>
+
+
+                 <h2>More Specialized Inputs:</h2>
+                 <p>HTML5 introduced many new type attributes for &lt;input&gt; to make forms smarter and more user-friendly.</p>
+                 <h3>type="password":</h3>
+                 <p>The text field used for sensitive information that should not be visible on the screen as the user types.</p>
+                 <p><strong><em>&lt;input type="password"&gt;.</em>It masks the input with dots or asterisks.</strong></p>
+                  <h3>type="number" with min and max:</h3>
+                    <p>This is used to enter a number, like a age, but wants to restrict the input to a valid range.</p>
+                 <p><strong><em>&lt;input type="number"&gt;</em> with min and max attributes for validation.This creates a number field, often with smallup/down arrows. The browsers will prevent the form from submitting if the user enters a number outside the range.</strong></p>
+                 
+                 <h3>type="date":</h3>
+                 <p>This asks the user to type a date in a specific format(e.g.,MM//DD//YYYY) is prone to errors.</p>
+                 <p><strong><em>&lt;input type="date"&gt;.</em>Most browsers will display a user-friendly calender date picker.</strong></p>
+                   
+                 <img src="./Screenshot (7).png" height="500px" alt="image">
+                   <p><strong>For reference watch the video:</strong></p>
+                    <iframe src="https://www.youtube.com/embed/a4j9R_DvZ8M?autoplay=1&mute=1" allowfullscreen></iframe>
+                </main>
+
+                 <footer> 
+                <p><strong>Copyright &copy; 2025 My Website Project. All the rights are reserved.</strong></p>
+                 </footer>            
+
+
+</body>
+</html>
